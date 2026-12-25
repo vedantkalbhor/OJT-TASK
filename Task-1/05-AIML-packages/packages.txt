@@ -1,0 +1,43 @@
+# Python Packages for AI and Machine Learning
+
+Python provides various libraries and packages for developing Artificial Intelligence (AI) and Machine Learning (ML) applications. Different packages are used for different tasks. No single package supports all AI/ML models.
+
+### 1. Scikit-learn
+Used for traditional Machine Learning algorithms such as Linear Regression, Logistic Regression, KNN, SVM, Decision Tree and Random Forest.
+
+### 2. TensorFlow
+An open-source framework used for Deep Learning and Neural Networks.
+
+### 3. PyTorch
+A Machine Learning framework used for Deep Learning, Computer Vision and Neural Networks.
+
+### 4. OpenCV
+A library used for image processing, video processing, face detection and object detection.
+
+### 5. Keras
+A high-level Deep Learning API used to build and train Neural Networks.
+
+### 6. XGBoost
+A Machine Learning library used for classification, regression and prediction tasks.
+
+### 7. NumPy
+A Python library used for numerical calculations and working with arrays.
+
+### 8. Pandas
+A Python library used for data handling, cleaning and analysis.
+
+## Installation Commands
+
+```bash
+pip install scikit-learn
+pip install tensorflow
+pip install torch torchvision
+pip install opencv-python
+pip install keras
+pip install xgboost
+pip install numpy pandas
+```
+
+## Conclusion
+
+These Python packages are widely used in AI and Machine Learning projects. Scikit-learn is useful for traditional ML, TensorFlow and PyTorch for Deep Learning, and OpenCV for Computer Vision. Other packages support data processing and model development.

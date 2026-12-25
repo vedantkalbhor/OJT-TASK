@@ -1,0 +1,99 @@
+# AI/ML Project Structure
+
+## 1. Introduction
+
+An AI/ML project structure is an organised arrangement of folders and files used to develop, train, test and deploy Machine Learning models. A proper structure makes a project easier to understand, manage, maintain and reuse.
+
+## 2. Common AI/ML Project Structure
+
+```text
+AI_ML_Project/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── external/
+│
+├── notebooks/
+│   └── data_analysis.ipynb
+│
+├── src/
+│   ├── data_collection.py
+│   ├── preprocessing.py
+│   ├── feature_engineering.py
+│   ├── train.py
+│   ├── evaluate.py
+│   └── predict.py
+│
+├── models/
+│   └── trained_model.pkl
+│
+├── tests/
+│   └── test_model.py
+│
+├── outputs/
+│   ├── graphs/
+│   └── reports/
+│
+├── config/
+│   └── config.yaml
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## 3. Explanation of Folders and Files
+
+**1. data:** Stores datasets used in the project.
+- raw: Original collected data.
+- processed: Cleaned and prepared data.
+- external: Data received from external sources.
+
+**2. notebooks:** Contains Jupyter notebooks used for data exploration, visualisation and experiments.
+
+**3. src:** Contains the main Python source code.
+- data_collection.py: Collects data.
+- preprocessing.py: Cleans and prepares data.
+- feature_engineering.py: Creates useful features.
+- train.py: Trains the ML model.
+- evaluate.py: Evaluates model performance.
+- predict.py: Generates predictions.
+
+**4. models:** Stores trained Machine Learning models.
+
+**5. tests:** Contains testing code to check whether project components work correctly.
+
+**6. outputs:** Stores generated graphs, prediction results and reports.
+
+**7. config:** Stores configuration settings such as model parameters and file paths.
+
+**8. requirements.txt:** Contains the Python packages required to run the project.
+
+**9. README.md:** Provides project details, installation steps and instructions.
+
+**10. .gitignore:** Specifies files and folders that Git should not upload.
+
+## 4. Steps in an AI/ML Project
+
+1. **Data Collection:** Collect data from files, databases or other sources.
+2. **Data Preprocessing:** Clean data and handle missing values.
+3. **Data Analysis:** Understand the dataset using statistics and visualisations.
+4. **Feature Engineering:** Select or create useful input features.
+5. **Model Training:** Train a Machine Learning algorithm using the dataset.
+6. **Model Evaluation:** Check model performance using suitable metrics.
+7. **Prediction:** Use the trained model to predict new data.
+8. **Model Deployment:** Make the model available for real-world use.
+
+## 5. Importance of Project Structure
+
+- Keeps project files organised.
+- Makes code easier to understand.
+- Helps in debugging and testing.
+- Supports teamwork and collaboration.
+- Makes model development and maintenance easier.
+- Helps manage large AI/ML projects.
+
+## 6. Conclusion
+
+A proper AI/ML project structure is important for developing reliable Machine Learning applications. It separates datasets, source code, trained models, outputs and configuration files, making the project easier to manage, test, maintain and deploy.

@@ -1,0 +1,67 @@
+# PANDAS BASICS
+
+## 1. What is Pandas?
+
+Pandas is a Python library used for data analysis and data manipulation. It helps us organise, read, clean and understand data.
+
+## 2. Why is Pandas Used?
+
+- To read data from CSV and Excel files.
+- To organise data in rows and columns.
+- To clean missing or incorrect data.
+- To filter and sort information.
+- To analyse large datasets.
+
+## 3. Main Data Structures
+
+Pandas has two main data structures:
+
+- Series: A one-dimensional collection of data.
+- DataFrame: A two-dimensional table with rows and columns.
+
+## 4. Common Pandas Functions
+
+- `pd.read_csv()` – Reads a CSV file.
+- `pd.read_excel()` – Reads an Excel file.
+- `head()` – Shows the first five rows by default.
+- `tail()` – Shows the last five rows by default.
+- `info()` – Shows information about the dataset.
+- `describe()` – Shows basic statistical details.
+- `isnull()` – Checks missing values.
+- `dropna()` – Removes rows with missing values.
+- `fillna()` – Fills missing values.
+
+## 5. Example
+
+
+import pandas as pd
+
+data = {
+    "Name": ["Amit", "Rahul", "Priya"],
+    "Age": [21, 22, 20]
+}
+
+df = pd.DataFrame(data)
+print(df)
+
+
+Output:
+
+
+    Name  Age
+0   Amit   21
+1  Rahul   22
+2  Priya   20
+```
+
+## 6. Applications of Pandas
+
+- Data Analysis
+- Data Cleaning
+- Data Processing
+- Data Science
+- Machine Learning
+
+## 7. Conclusion
+
+Pandas is a useful Python library for handling and analysing data. It makes working with tables and datasets easier.

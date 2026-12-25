@@ -1,0 +1,237 @@
+# PYTHON BASICS – OJT TASK 1
+
+## 1. Introduction to Python
+
+Python is a popular programming language. It is easy to learn because its syntax is simple and similar to everyday English.
+
+Python is used in Data Science, Artificial Intelligence, Machine Learning, Web Development and Automation.
+
+Python was created by Guido van Rossum and released in 1991.
+
+## 2. Features of Python
+
+- Easy to learn and understand.
+- Simple and readable syntax.
+- Free and open-source.
+- Works on Windows, Linux and macOS.
+- Supports object-oriented programming.
+- Has many useful libraries.
+- Can be used for different types of projects.
+
+## 3. Applications of Python
+
+Python is used in many areas:
+
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Web Development
+- Data Analysis
+- Automation
+- Computer Vision
+- Software Development
+
+## 4. Variables
+
+Variables are used to store information in a program.
+
+Example:
+
+```python
+name = "Vedant"
+age = 20
+city = "Thane"
+```
+
+Here, name, age and city are variables.
+
+## 5. Data Types
+
+Data types tell us what kind of information is stored in a variable.
+
+Common data types:
+
+- int: Stores whole numbers. Example: 10
+- float: Stores decimal numbers. Example: 10.5
+- str: Stores text. Example: "Hello"
+- bool: Stores True or False.
+- list: Stores multiple items in one variable.
+- tuple: Stores multiple items that cannot be changed.
+- dict: Stores information in key-value pairs.
+- set: Stores unique items.
+
+## 6. Operators
+
+Operators are used to perform calculations and comparisons.
+
+Main types:
+
+- Arithmetic: +, -, *, /, %
+- Comparison: ==, !=, >, <
+- Logical: and, or, not
+- Assignment: =, +=, -=
+
+Example:
+
+```python
+a = 10
+b = 5
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+```
+
+## 7. Input and Output
+
+The input() function is used to take information from the user.
+
+The print() function is used to display information.
+
+Example:
+
+```python
+name = input("Enter your name: ")
+print("Hello", name)
+```
+
+## 8. Conditional Statements
+
+Conditional statements help a program make decisions based on a condition.
+
+Python uses if, elif and else.
+
+Example:
+
+```python
+marks = 75
+
+if marks >= 80:
+    print("Excellent")
+elif marks >= 60:
+    print("Good")
+else:
+    print("Needs improvement")
+```
+
+## 9. Loops
+
+Loops are used to repeat a task multiple times.
+
+Python has two main types of loops:
+
+1. For loop
+2. While loop
+
+For loop example:
+
+```python
+for i in range(1, 6):
+    print(i)
+```
+
+While loop example:
+
+```python
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
+```
+
+## 10. Lists
+
+A list is used to store multiple items in one variable. Lists can be changed after creation.
+
+Example:
+
+```python
+fruits = ["Apple", "Mango", "Banana"]
+
+print(fruits)
+print(fruits[0])
+```
+
+## 11. Tuples
+
+A tuple is used to store multiple items, but its values cannot be changed after creation.
+
+Example:
+
+```python
+numbers = (10, 20, 30)
+
+print(numbers)
+```
+
+## 12. Dictionaries
+
+A dictionary stores information in key-value pairs.
+
+Example:
+
+```python
+student = {
+    "name": "Vedant",
+    "age": 20,
+    "city": "Thane"
+}
+
+print(student["name"])
+```
+
+## 13. Functions
+
+A function is a block of code that performs a particular task. It helps us reuse code.
+
+Example:
+
+```python
+def greet(name):
+    print("Hello", name)
+
+greet("Vedant")
+```
+
+## 14. File Handling
+
+File handling is used to create, read and write files using Python.
+
+Example:
+
+```python
+file = open("sample.txt", "w")
+file.write("Hello Python")
+file.close()
+```
+
+Common file modes:
+
+- r: Read a file.
+- w: Write to a file.
+- a: Add new content to a file.
+
+## 15. Python Libraries
+
+Python libraries contain ready-made code that helps us perform different tasks.
+
+Some popular libraries:
+
+- NumPy: Used for numerical calculations.
+- Pandas: Used for data analysis.
+- OpenCV: Used for image processing.
+- Matplotlib: Used for graphs and charts.
+- Scikit-learn: Used for machine learning.
+- TensorFlow: Used for machine learning and deep learning.
+- PyTorch: Used for deep learning and AI applications.
+
+## 16. Advantages of Python
+
+- Easy to read and write.
+- Saves development time.
+- Has a large community.
+- Supports many libraries and tools.
+- Useful for data-related and AI projects.
+

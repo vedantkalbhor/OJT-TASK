@@ -1,0 +1,66 @@
+# OpenCV and Computer Vision
+
+## 1. Computer Vision
+
+Computer Vision is a field of Artificial Intelligence (AI) that enables computers to understand, analyse and interpret images and videos.
+
+**Main Tasks:**
+- Image Classification – Identifying objects in an image.
+- Object Detection – Detecting and locating objects.
+- Face Recognition – Identifying people using facial features.
+- Image Segmentation – Dividing an image into different regions.
+
+## 2. OpenCV
+
+OpenCV stands for Open Source Computer Vision Library. It is an open-source Python library used for image processing and video processing. It helps developers build computer vision applications.
+
+**Features:**
+- Reading and displaying images.
+- Resizing and cropping images.
+- Converting images into grayscale.
+- Detecting edges and objects.
+- Processing videos.
+
+**Installation:**
+
+```bash
+pip install opencv-python
+```
+
+**Important Functions:**
+
+| Function | Use |
+|---|---|
+| `cv2.imread()` | Reads an image |
+| `cv2.imshow()` | Displays an image |
+| `cv2.resize()` | Resizes an image |
+| `cv2.cvtColor()` | Changes image colour |
+| `cv2.imwrite()` | Saves an image |
+
+**Example:**
+
+```python
+import cv2
+
+img = cv2.imread("image.jpg")
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+
+cv2.imshow("Grayscale", gray)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+```
+
+**Output:** Displays the image in black and white.
+
+## 3. Applications
+
+- Face detection and recognition.
+- Object detection.
+- Medical image analysis.
+- Security and surveillance.
+- Self-driving cars.
+- Traffic monitoring.
+
+## 4. Conclusion
+
+Computer Vision enables computers to understand visual information, while OpenCV provides tools to perform image and video processing tasks. Both are widely used in Artificial Intelligence applications.

@@ -1,0 +1,52 @@
+# NUMPY BASICS
+
+## 1. What is NumPy?
+
+NumPy stands for Numerical Python. It is a Python library used for numerical calculations and working with arrays.
+
+## 2. Why is NumPy Used?
+
+- To perform mathematical calculations.
+- To work with large amounts of numerical data.
+- To create and manage arrays.
+- To perform calculations faster.
+
+## 3. NumPy Array
+
+An array stores multiple values in one variable. NumPy arrays are useful for working with numerical data.
+
+Example:
+
+import numpy as np
+
+numbers = np.array([10, 20, 30, 40])
+print(numbers)
+```
+
+Output:
+
+[10 20 30 40]
+
+
+## 4. Common NumPy Functions
+
+- `np.array()` – Creates an array.
+- `np.zeros()` – Creates an array filled with zeros.
+- `np.ones()` – Creates an array filled with ones.
+- `np.arange()` – Creates a sequence of numbers.
+- `np.mean()` – Finds the average.
+- `np.sum()` – Calculates the total.
+- `np.max()` – Finds the highest value.
+- `np.min()` – Finds the lowest value.
+
+## 5. Applications of NumPy
+
+- Data Science
+- Data Analysis
+- Machine Learning
+- Scientific Computing
+- Mathematical Calculations
+
+## 6. Conclusion
+
+NumPy is an important Python library that makes numerical calculations easier and faster. It is widely used in Data Science and Machine Learning.
